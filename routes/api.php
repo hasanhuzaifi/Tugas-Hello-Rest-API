@@ -1,0 +1,15 @@
+<?php
+use Illuminate\Support\Facades\Route;
+
+Route::get('/status', function () {
+    return response()->json([
+        'app' => 'Todo API',
+        'status' => 'running'
+    ]);
+});
+
+Route::get('/greet/{name}', function ($name) {
+    return response()->json([
+        'message' => "Hello, $name!"
+    ]);
+});
